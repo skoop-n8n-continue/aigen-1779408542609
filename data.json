@@ -1,0 +1,475 @@
+{
+  "app_id": "aigen-1779408542609",
+  "document_version": 1,
+  "sections": {
+    "storefront": {
+      "chain_name": {
+        "type": "text",
+        "label": "Chain Name",
+        "value": "Stack Street Burger Co."
+      },
+      "board_title": {
+        "type": "text",
+        "label": "Board Title",
+        "value": "Daily Specials & Handheld Favorites"
+      },
+      "tagline": {
+        "type": "text",
+        "label": "Tagline",
+        "value": "Two neighborhood kitchens serving bold burgers, combo steals, and late-night bites."
+      },
+      "logo": {
+        "type": "file",
+        "label": "Logo",
+        "value": "assets/logo_h6k2p9.png",
+        "meta": {
+          "accepted_formats": ["png", "jpg", "svg"],
+          "path": "assets/"
+        }
+      }
+    },
+    "app_settings": {
+      "primary_color": {
+        "type": "color",
+        "label": "Primary Color",
+        "value": "#ff7a18"
+      },
+      "accent_color": {
+        "type": "color",
+        "label": "Accent Color",
+        "value": "#00b7af"
+      },
+      "background_color": {
+        "type": "color",
+        "label": "Background Color",
+        "value": "#0d1015"
+      },
+      "panel_color": {
+        "type": "color",
+        "label": "Panel Color",
+        "value": "#171b22"
+      },
+      "text_color": {
+        "type": "color",
+        "label": "Text Color",
+        "value": "#fff7ec"
+      },
+      "muted_color": {
+        "type": "color",
+        "label": "Muted Text Color",
+        "value": "#b8b0a5"
+      },
+      "mode_override": {
+        "type": "enum",
+        "label": "Mode Override",
+        "value": "lunch_rush",
+        "meta": {
+          "options": ["auto", "standard", "lunch_rush", "late_night"]
+        }
+      },
+      "lunch_start_hour": {
+        "type": "number",
+        "label": "Lunch Start Hour",
+        "value": 11,
+        "meta": {
+          "format": "integer"
+        }
+      },
+      "lunch_end_hour": {
+        "type": "number",
+        "label": "Lunch End Hour",
+        "value": 14,
+        "meta": {
+          "format": "integer"
+        }
+      },
+      "late_night_start_hour": {
+        "type": "number",
+        "label": "Late Night Start Hour",
+        "value": 21,
+        "meta": {
+          "format": "integer"
+        }
+      },
+      "show_clock": {
+        "type": "boolean",
+        "label": "Show Clock",
+        "value": true
+      }
+    },
+    "ui_labels": {
+      "now_serving_label": {
+        "type": "text",
+        "label": "Now Serving Label",
+        "value": "Now Serving"
+      },
+      "board_mode_label": {
+        "type": "text",
+        "label": "Board Mode Label",
+        "value": "Board Mode"
+      },
+      "specials_kicker": {
+        "type": "text",
+        "label": "Specials Kicker",
+        "value": "Today at both spots"
+      },
+      "specials_heading": {
+        "type": "text",
+        "label": "Specials Heading",
+        "value": "Daily specials"
+      },
+      "menu_kicker": {
+        "type": "text",
+        "label": "Menu Kicker",
+        "value": "Creative classics"
+      },
+      "menu_heading": {
+        "type": "text",
+        "label": "Menu Heading",
+        "value": "Menu spotlight"
+      },
+      "footer_label": {
+        "type": "text",
+        "label": "Footer Label",
+        "value": "Daypart rule"
+      },
+      "locations_label": {
+        "type": "text",
+        "label": "Locations Label",
+        "value": "Locations"
+      },
+      "combo_chip_label": {
+        "type": "text",
+        "label": "Combo Chip Label",
+        "value": "Combo"
+      }
+    },
+    "mode_messages": {
+      "standard_label": {
+        "type": "text",
+        "label": "Standard Mode Label",
+        "value": "All-Day Menu"
+      },
+      "standard_message": {
+        "type": "text",
+        "label": "Standard Mode Message",
+        "value": "Daily specials stay front and center while the core burger lineup fills the board."
+      },
+      "lunch_label": {
+        "type": "text",
+        "label": "Lunch Rush Label",
+        "value": "Lunch Rush"
+      },
+      "lunch_message": {
+        "type": "text",
+        "label": "Lunch Rush Message",
+        "value": "From 11am to 2pm, combo deals glow brighter and jump to the front of the board."
+      },
+      "late_label": {
+        "type": "text",
+        "label": "Late Night Label",
+        "value": "Late Night"
+      },
+      "late_message": {
+        "type": "text",
+        "label": "Late Night Message",
+        "value": "After 9pm, the board dims and trims down to the short late menu for faster ordering."
+      }
+    },
+    "locations": {
+      "type": "collection",
+      "label": "Locations",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Location Name"
+        },
+        "neighborhood": {
+          "type": "text",
+          "label": "Neighborhood"
+        },
+        "address": {
+          "type": "text",
+          "label": "Address"
+        }
+      },
+      "value": [
+        {
+          "id": "loc_a2f4k8",
+          "name": "Riverton",
+          "neighborhood": "River Market",
+          "address": "148 Main Street"
+        },
+        {
+          "id": "loc_m7p3t1",
+          "name": "Northgate",
+          "neighborhood": "Warehouse District",
+          "address": "822 Foundry Avenue"
+        }
+      ]
+    },
+    "daily_specials": {
+      "type": "collection",
+      "label": "Daily Specials",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "location": {
+          "type": "linked",
+          "label": "Location",
+          "meta": {
+            "collection": "locations",
+            "display_field": "name"
+          }
+        },
+        "title": {
+          "type": "text",
+          "label": "Special Title"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        },
+        "price": {
+          "type": "number",
+          "label": "Special Price",
+          "meta": {
+            "format": "currency"
+          }
+        },
+        "badge_text": {
+          "type": "text",
+          "label": "Badge Text"
+        },
+        "image": {
+          "type": "file",
+          "label": "Special Image",
+          "meta": {
+            "accepted_formats": ["png", "jpg", "webp"],
+            "path": "assets/products/"
+          }
+        }
+      },
+      "value": [
+        {
+          "id": "spec_h3n5q2",
+          "location": "loc_a2f4k8",
+          "title": "Patio Pepper Jack Stack",
+          "description": "Double smashed patties, pepper jack, charred jalapeno relish, and lime mayo.",
+          "price": 11.99,
+          "badge_text": "River Market Only",
+          "image": "assets/products/prod_a1b2c3_image_p4q5r6.png"
+        },
+        {
+          "id": "spec_r8w4c6",
+          "location": "loc_m7p3t1",
+          "title": "Maple Bacon Crunch",
+          "description": "Crisp onion strings, smoked bacon, and a maple mustard glaze built for the night crowd.",
+          "price": 12.49,
+          "badge_text": "Warehouse Favorite",
+          "image": "assets/products/prod_g7h8i9_image_v1w2x3.png"
+        }
+      ]
+    },
+    "menu_categories": {
+      "type": "collection",
+      "label": "Menu Categories",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Category Name"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Category Description"
+        }
+      },
+      "value": [
+        {
+          "id": "cat_b8j2m4",
+          "name": "Signature Burgers",
+          "description": "Stacked favorites that anchor the all-day board."
+        },
+        {
+          "id": "cat_c7v5l1",
+          "name": "Lunch Rush Combos",
+          "description": "Fast bundles that take over from 11am to 2pm."
+        },
+        {
+          "id": "cat_d6x9p3",
+          "name": "Sides & Sips",
+          "description": "Fries, shakes, and add-ons that balance the board."
+        },
+        {
+          "id": "cat_e4k8r2",
+          "name": "Late Night Short List",
+          "description": "After-dark bites with a tighter, faster menu."
+        }
+      ]
+    },
+    "menu_items": {
+      "type": "collection",
+      "label": "Menu Items",
+      "item_schema": {
+        "id": {
+          "type": "text",
+          "label": "ID"
+        },
+        "name": {
+          "type": "text",
+          "label": "Item Name"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        },
+        "price": {
+          "type": "number",
+          "label": "Price",
+          "meta": {
+            "format": "currency"
+          }
+        },
+        "category": {
+          "type": "linked",
+          "label": "Category",
+          "meta": {
+            "collection": "menu_categories",
+            "display_field": "name"
+          }
+        },
+        "service_window": {
+          "type": "enum",
+          "label": "Service Window",
+          "meta": {
+            "options": ["all_day", "lunch_rush", "late_night"]
+          }
+        },
+        "is_combo": {
+          "type": "boolean",
+          "label": "Is Combo"
+        },
+        "image": {
+          "type": "file",
+          "label": "Item Image",
+          "meta": {
+            "accepted_formats": ["png", "jpg", "webp"],
+            "path": "assets/products/"
+          }
+        }
+      },
+      "value": [
+        {
+          "id": "item_f2m8q4",
+          "name": "Roadhouse Stack",
+          "description": "American cheese, lettuce, pickles, and comeback sauce on a toasted brioche bun.",
+          "price": 10.49,
+          "category": "cat_b8j2m4",
+          "service_window": "all_day",
+          "is_combo": false,
+          "image": "assets/products/prod_a1b2c3_image_p4q5r6.png"
+        },
+        {
+          "id": "item_g5r1t9",
+          "name": "Firelane Chicken",
+          "description": "Crispy chicken breast, pepper jack, shredded lettuce, and spicy aioli.",
+          "price": 10.99,
+          "category": "cat_b8j2m4",
+          "service_window": "all_day",
+          "is_combo": false,
+          "image": "assets/products/prod_d4e5f6_image_s7t8u9.png"
+        },
+        {
+          "id": "item_h7c3v6",
+          "name": "Bacon Garage Smash",
+          "description": "Cheddar, caramelized onions, smoked bacon, and stack sauce.",
+          "price": 11.49,
+          "category": "cat_b8j2m4",
+          "service_window": "all_day",
+          "is_combo": false,
+          "image": "assets/products/prod_g7h8i9_image_v1w2x3.png"
+        },
+        {
+          "id": "item_j2n6w8",
+          "name": "Turbo Lunch Combo",
+          "description": "Roadhouse Stack, hand-cut fries, and a fountain drink with a fast-break price.",
+          "price": 12.99,
+          "category": "cat_c7v5l1",
+          "service_window": "lunch_rush",
+          "is_combo": true,
+          "image": "assets/products/prod_j1k2l3_image_y4z5a6.png"
+        },
+        {
+          "id": "item_k4p9x1",
+          "name": "Double Smash Combo",
+          "description": "Bacon Garage Smash, loaded fries, and an iced tea built for the noon line.",
+          "price": 13.99,
+          "category": "cat_c7v5l1",
+          "service_window": "lunch_rush",
+          "is_combo": true,
+          "image": "assets/products/prod_j1k2l3_image_y4z5a6.png"
+        },
+        {
+          "id": "item_l8q5z2",
+          "name": "Hand-Cut Fries",
+          "description": "Sea salt fries with choice of stack sauce or ranch.",
+          "price": 3.99,
+          "category": "cat_d6x9p3",
+          "service_window": "all_day",
+          "is_combo": false,
+          "image": "assets/products/prod_j1k2l3_image_y4z5a6.png"
+        },
+        {
+          "id": "item_m1s4b7",
+          "name": "Caramel Cream Shake",
+          "description": "Old-school vanilla shake blended with caramel ribbons and cookie crunch.",
+          "price": 5.49,
+          "category": "cat_d6x9p3",
+          "service_window": "all_day",
+          "is_combo": false,
+          "image": "assets/products/prod_d4e5f6_image_s7t8u9.png"
+        },
+        {
+          "id": "item_n3u7d5",
+          "name": "Slider Basket",
+          "description": "Three beef sliders, small fries, and comeback dip for the after-hours crowd.",
+          "price": 8.99,
+          "category": "cat_e4k8r2",
+          "service_window": "late_night",
+          "is_combo": false,
+          "image": "assets/products/prod_m4n5o6_image_b7c8d9.png"
+        },
+        {
+          "id": "item_p6w2f9",
+          "name": "Midnight Melt",
+          "description": "Patty melt with griddled onions, swiss, and tangy burger sauce.",
+          "price": 9.49,
+          "category": "cat_e4k8r2",
+          "service_window": "late_night",
+          "is_combo": false,
+          "image": "assets/products/prod_m4n5o6_image_b7c8d9.png"
+        },
+        {
+          "id": "item_q9y1h4",
+          "name": "Loaded Fry Boat",
+          "description": "Cheddar sauce, bacon crumble, pickled jalapenos, and scallions over crisp fries.",
+          "price": 6.49,
+          "category": "cat_e4k8r2",
+          "service_window": "late_night",
+          "is_combo": false,
+          "image": "assets/products/prod_m4n5o6_image_b7c8d9.png"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Street Burger Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app-container">
+      <header class="hero-shell">
+        <div class="brand-block">
+          <img class="brand-logo" data-bind-src="storefront.logo" src="" alt="Stack Street Burger Co. logo">
+          <div class="brand-copy">
+            <p class="eyebrow" data-bind-text="ui_labels.now_serving_label"></p>
+            <h1 class="brand-title" data-bind-text="storefront.chain_name"></h1>
+            <p class="brand-subtitle" data-bind-text="storefront.tagline"></p>
+          </div>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card glow-card">
+            <span class="metric-label" data-bind-text="ui_labels.board_mode_label"></span>
+            <strong class="metric-value" id="mode-label"></strong>
+            <p class="metric-copy" id="mode-message"></p>
+          </div>
+          <div class="metric-card locations-card">
+            <div class="metric-head">
+              <span class="metric-label" data-bind-text="ui_labels.locations_label"></span>
+              <span class="time-pill" id="clock-panel" data-bind-show="app_settings.show_clock">
+                <span id="clock-text"></span>
+              </span>
+            </div>
+            <div class="location-list" id="location-list"></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="board-grid">
+        <section class="panel specials-panel">
+          <div class="section-heading">
+            <p class="eyebrow" data-bind-text="ui_labels.specials_kicker"></p>
+            <h2 data-bind-text="ui_labels.specials_heading"></h2>
+          </div>
+          <div class="specials-grid" id="specials-grid"></div>
+        </section>
+
+        <section class="panel menu-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow" data-bind-text="ui_labels.menu_kicker"></p>
+              <h2 data-bind-text="ui_labels.menu_heading"></h2>
+            </div>
+            <p class="board-title-copy" data-bind-text="storefront.board_title"></p>
+          </div>
+          <div class="menu-columns" id="menu-columns"></div>
+        </section>
+      </main>
+
+      <footer class="board-footer">
+        <span class="footer-label" data-bind-text="ui_labels.footer_label"></span>
+        <span class="footer-message" id="footer-message"></span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
